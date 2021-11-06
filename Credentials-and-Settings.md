@@ -21,7 +21,7 @@ These are settings and options you may wish to update for your install.  They ar
 SETTING/Example | Valid Values/Purpose
 -----------|-------------
 ```PIN DEFINTIONS```| You should only need to change these if your build uses different pins
-```WIFIMODE 2``` |	0=AP mode only, 1=Wifi only, 2=both
+```WIFIMODE 2``` |0=AP mode only, 1=Wifi only, 2=both
 ```SERIAL_DEBUG 0```|0 = Disable (must be disabled if using RX/TX pins), 1 = enable
 ```MQTTMODE 1```| 0 or 1 - enable/disable MQTT
 ```MQTTCLIENT 'goblinhead```|MQTT Client name - must be unique on your network
