@@ -11,5 +11,5 @@ The "Skull Head" version only allows the LED eyes to be controlled as a single e
 
 Otherwise, the feature set is indentical between the two builds.
 
-For full details on the build, and the differences between the two versions, see the blog article [Halloween Props with Moving Head and Sound](https://resinchemtech.blogspot.com/2021/10/halloween-props-with-moving-head-and.html)
+For full details on the build, and the differences between the two versions, see the blog article [Halloween Props with Moving Head and Sound](https://resinchemtech.blogspot.com/2021/11/halloween-props-with-moving-head-and.html)
 
