@@ -14,7 +14,7 @@ After completing the initial upload via USB, it is possible to then update the m
 - Verify you have the right board selected
 - For the port, select the network port 'ota_host_name at *your-controller-ip-address*' (ota_host_name is the name you defined in the Settings file)
 
-![Arduino_OTA](https://user-images.githubusercontent.com/55962781/119407771-b6ae2a00-bcb2-11eb-98ff-38d019a197dd.jpg)
+![OTAPort](https://user-images.githubusercontent.com/55962781/140611435-1fa35f4a-d29a-48f1-8c8b-5a29013c7c73.jpg)
 
 
 If you do not see the controller IP address listed under network ports, see the mDNS prerequisites above.  You might also try restarting the controller and relaunching the Arduino IDE.  I have found that on occasion, the port disappears.  But a restart of the controller generally resolves this issue.  You may also need to increase the ```ota_boot_time_window``` in the settings file (see the Credentials and Settings wiki topic).
