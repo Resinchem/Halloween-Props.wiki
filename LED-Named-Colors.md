@@ -1,6 +1,6 @@
 EYE PIC
 
-As built in the blog article [Halloween Props with Moving Head and Sound](https://resinchemtech.blogspot.com/2021/10/halloween-props-with-moving-head-and.html), the LED eyes use two common cathode RGB LEDs.  This allows up to seven different colors (eight, including "black" -- which is the same as OFF) by combining the red, green and blue LEDs.
+As built in the blog article [Halloween Props with Moving Head and Sound](https://resinchemtech.blogspot.com/2021/11/halloween-props-with-moving-head-and.html), the LED eyes use two common cathode RGB LEDs.  This allows up to seven different colors (eight, including "black" -- which is the same as OFF) by combining the red, green and blue LEDs.
 
 The application will accept the following values for color when used to set or change the LED eye color of the prop:
 
