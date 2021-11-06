@@ -36,14 +36,16 @@ SETTING/Example | Valid Values/Purpose
 ```eye_color_idle = "blue"```|Default eye color on boot and when no motion detected
 ```audioVolume = 25"```|Audio volume 0-30
 ```autoMotion = true```|Enables or disables (false) motion detector activation
-```  -- ```|**The following settings are only applicable if autoMotion is enabled (true)**
+```  - ```|**The following settings are only applicable if autoMotion is enabled (true)**
 ```motion_reset_time = 15000```|Time to delay between motion events, in milliseconds
 ```head_reset_time = 2000```|Time to hold head before resetting, in milliseconds
 ```eye_color_active = "red"```|Default eye color when active (motion detected)
 ```autoBlink = true```|Blink eyes at random interval between min and max values
 ```blink_time_max = 10000```|Max time between blinks when no motion, in millisecs
 ```blink_time_min = 3000```|Min time between blinks when no motion, in millisecs
+
 **Detailed settings descriptions**
+
 *```WIFI MODE```*
 The controller can broadcast a local hotspot in addition to, or instead of, connecting to your WiFi Network.  The hotspot broadcast will be the ```AP_SSID``` you defined in the Credentials.h file.  It is recommended to set this option to 2 (and enable autoMotion) if you wish the prop to operate in standalone mode without a WiFi connection.  
 
@@ -79,7 +81,7 @@ To avoid whipping the head from a start to end position, the servo moves in 5 de
 
 
 *```eye_color_idle```*
-This is the default color that the LEDs (eyes) will be set to upon boot.  In addition, if autoMotion is enabled, it is the eye color that the LEDs will return to after the auto-motion process completes and no motion is detected.  See the wiki LED named colors for valid string values.
+This is the default color that the LEDs (eyes) will be set to upon boot.  In addition, if autoMotion is enabled, it is the eye color that the LEDs will return to after the auto-motion process completes and no motion is detected.  See the wiki [LED named colors](https://github.com/Resinchem/Halloween-Props/wiki/LED-Named-Colors) for valid string values.
 
 *```audioVolume```*
 This will set the default volume level of the DFPlayer for outputting .mp3 files.  Valid values are 0-30.  If you specify a value outside of this range, it will be corrected to either 0 or 30.
@@ -101,7 +103,7 @@ This is the amount of time that must pass between autoMotion activations.  By de
 This is the time the head will pause, in milliseconds, after motion-activated rotation before returning to the starting position.  You may wish to adjust this to match the time it takes your audio to play.  **Do not set this to a large value or it may cause an ESP8266 watchdog reset** This value should be no greater than 5000 (5 seconds).  If your controller is randomly rebooting during the motion process, you may need to shorten this time.
 
 *```eye_color_active```*
-This is the color the LEDs/eyes will change to upon detected motion.  See the wiki LED named colors for valid string values.
+This is the color the LEDs/eyes will change to upon detected motion.  See the wiki [LED named colors](https://github.com/Resinchem/Halloween-Props/wiki/LED-Named-Colors) for valid string values.
 
 *```rotation_dir```*
 Indicates whether the head should turn to the right (0) or to the left (1) when motion is detected.  Works with the min_rotate and max_rotate values below.
