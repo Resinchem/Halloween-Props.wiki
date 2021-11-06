@@ -14,4 +14,4 @@ Highlights of some of the features are:
 
 Note that there are two different versions of the application depending on which build you created.  ** The two versions are not interchangeable! **  See [Build Differences](https://github.com/Resinchem/Halloween-Props/wiki/Build-Differences) for details.
 
-For build information, including parts list, detailed wiring schematics and more, see the blog article [Halloween Props with Moving Head and Sound](https://resinchemtech.blogspot.com/2021/10/halloween-props-with-moving-head-and.html) 
+For build information, including parts list, detailed wiring schematics and more, see the blog article [Halloween Props with Moving Head and Sound](https://resinchemtech.blogspot.com/2021/11/halloween-props-with-moving-head-and.html) 
