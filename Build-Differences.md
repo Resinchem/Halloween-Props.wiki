@@ -1,4 +1,5 @@
-PIC - DUAL THUMB 
+![Thumb_Goblin_vs_Skull](https://user-images.githubusercontent.com/55962781/140610895-798a27bd-9763-4cc0-a536-641145e69545.jpg)
+
 
 This repository contains two similar but slightly different versions of the application.  There are two diffent versions of the controller with similar but slightly different features.
 
