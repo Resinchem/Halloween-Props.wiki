@@ -121,6 +121,6 @@ When enabled (true), the LEDs/eyes will blink at a random interval of time betwe
 The minimum amount of time that can pass between eye blinks when autoBlink is enabled.
 
 *```blink_time_max```*
-The maximum amount of time that can pass between eye blins when autoBlink is enabled.
+The maximum amount of time that can pass between eye blinks when autoBlink is enabled.
 
 
