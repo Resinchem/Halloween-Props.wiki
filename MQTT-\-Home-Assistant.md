@@ -4,11 +4,13 @@ If MQTT is configured in the Credentials.h file and enabled in the Settings.h fi
 
 The values ```MQTT_TOPIC_SUB``` and ```MQTT_TOPIC_PUB``` will be substituted with the topics you define in the settings file.  See the Settings and Credentials page for more information on defining your own MQTT topics.  The commands are available for both build models, except that the "goblin_head" build permits individual LED/eye control, while the "skull_head" build only has a single control for both LEDs/eyes as one.
 
-Note that when using MQTT control, it is likely that you will want to disable the autoMotion option in the Settings.h file.  While this is technically not required, if you change something like eye color or head position via MQTT and motion is detected, the autoMotion routine will run and reset any changes you have made via MQTT.  For these reasons, if you wish to control the props via automation and MQTT, it is recommended that you disable autoMotion in the settings.
+Note that when using MQTT control, it is likely that you will also want to disable the autoMotion setting.  While this is technically not required, if you change something like eye color or head position via MQTT and motion is detected, the autoMotion routine will run and reset any changes you have made via MQTT.  For these reasons, if you wish to control the props via automation and MQTT, it is recommended that you disable autoMotion in the settings or via MQTT.
 
 *Command Topics* - issued TO the the controller to control the prop (applicable to both build versions)
  TOPIC | PAYLOAD | NOTES
  --------|----------|-------
+ ```MQTT_TOPIC_SUB/automotion```|ON or OFF|Enables or disables motion activation
+ ```MQTT_TOPIC_SUB/autoblink```|ON or OFF|Enables or disables auto-blinking (automotion must be on for this to be enabled)
  ```MQTT_TOPIC_SUB/movehead```|0-180|Move head to provided position, in degrees
  ```MQTT_TOPIC_SUB/eyecolor```|named color|Set both LEDs/eyes to one of the named colors
  ```MQTT_TOPIC_SUB/audiovol```|0-30|Set the audio volume for the DFPlayer Mini
