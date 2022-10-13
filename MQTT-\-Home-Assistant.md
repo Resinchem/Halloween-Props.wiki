@@ -74,4 +74,4 @@ automation:
 		payload: 2
 ```
 
-Many, many other possilities exist.  Use a prop as an alarm clock. Use it for notifications and to make announcements. Make a Christmas version with Santa and have it play holiday music, etc.
+Many, many other possibilities exist.  Use a prop as an alarm clock. Use it for notifications and to make announcements. Make a Christmas version with Santa and have it play holiday music, etc.
