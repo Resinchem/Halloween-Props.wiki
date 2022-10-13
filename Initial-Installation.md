@@ -24,7 +24,9 @@ You can download the Arduino IDE for free from the [Arduino Web Site](https://ww
 * PubSubClient (if planning to use/enable MQTT)
 
 Install any missing libraries via the Library Manager
+
 5. Connect your NodeMCU (or other board) to the computer via USB cable.  Assure you have selected the proper board and COM port via the tools menu.  Verify the sketch.
+
 6. If no errors occur, you are ready to upload the sketch to your board.  Once the upload completes and the board is reset, you will need to determine the IP address on your network.  This can be done via either your router, or by using the Arduino IDE and looking under Tools->Ports for the OTA_HOSTNAME you defined in Settings.  The port, if found, will also list the IP address of the controller.  Just note the IP address as you will need it for OTA updates or to remotely reboot the board.
 
 At this point, you can disconnect the controller from the computer and move to any other location as long as the controller can receive and adequate WiFi signal on the same 2.4GHz SSID as your device for OTA updates or to receive optional MQTT command.  You can power the controller using any other 5V DC power source that can supply at least 5 amps (10 recommended).  Any future uploads to the code can be performed over-the-air (See OTA Updates for more info).
